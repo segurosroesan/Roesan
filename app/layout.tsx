@@ -77,7 +77,7 @@ export default function RootLayout({
             height="1"
             width="1"
             style={{ display: "none" }}
-            src="https://www.facebook.com/tr?id=957204397403639&ev=PageView&noscript=1"
+            src="https://www.facebook.com/tr?id=1819148702600644&ev=PageView&noscript=1"
             alt=""
           />
         </noscript>
@@ -109,7 +109,8 @@ n.queue=[];t=b.createElement(e);t.async=!0;
 t.src=v;s=b.getElementsByTagName(e)[0];
 s.parentNode.insertBefore(t,s)}(window, document,'script',
 'https://connect.facebook.net/en_US/fbevents.js');
-fbq('init', '957204397403639');
+fbq('set', 'autoConfig', false, '1819148702600644');
+fbq('init', '1819148702600644');
 fbq('track', 'PageView');`}
         </Script>
         <MetaPixelPageView />

@@ -94,6 +94,9 @@ export default function ContactPage() {
                         'currency': 'COP'
                     });
                 }
+
+                // Meta: solo tras confirmación del CRM y sin datos del formulario
+                (window as any).fbq?.('track', 'Lead');
             }
             setFormData({ name: "", phone: "", email: "", topic: "", message: "" });
         } catch (err) {

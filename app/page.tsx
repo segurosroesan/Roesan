@@ -69,8 +69,8 @@ const insuranceAgencyJsonLd = {
   currenciesAccepted: "COP",
   openingHours: "Mo-Fr 08:30-17:00",
   sameAs: [
-    "https://www.facebook.com/Roesanltda/",
-    "https://www.instagram.com/roesanseguros",
+    "https://www.facebook.com/profile.php?id=61595900005305",
+    "https://www.instagram.com/segurosroesan/",
     "https://co.linkedin.com/company/roesan-agencia-de-seguros",
   ],
 };
